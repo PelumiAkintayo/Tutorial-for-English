@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PFA Parts Of Speech <img src="./images/pfa-tutorials-high-resolution-logo-removebg-preview.png" alt=""></title>
+  <link rel="stylesheet" href="partsofspeech.css">
+</head>
+
+<body>
+
+  <div id="navbar">
+
+    <div id="navlogo">
+
+      <img src="images/pfa-tutorials-high-resolution-logo-removebg-preview.png" id="logo" alt="">
+
+
+      <!--  Nav Bar Options-->
+      <nav>
+        <ul class="sidebar">
+          <li onclick=hideSidebar()><a href="#"><img src="Images/close_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png"
+                alt=""> </a></li>
+          <li> <a href="./index.html" id="Home">Home</a> </li>
+          <li> <a href="./about.html" id="About">About and Games</a> </li>
+          <li> <a href="./capital.html" id="capital">Capitals</a> </li>
+          <li> <a href="./partsofspeech.html" id="Login">Parts Of Speech</a> </li>
+          <li> <a href="./punctuation.html" id="Login">Punctuation</a> </li>
+          <li> <a href="./paragraphessaysentence copy.html" id="Login"></a> Sentence Paragraph Essay </li>
+          <li> <a href="./languagetranslator.html" id="Login">Langauge Translator</a> </li>
+
+
+        </ul>
+        <ul>
+          <li><a href="#"></a></li>
+          <li class="hideOnMobile" id="Home"><a href="./index.html">Home</a></li>
+          <li class="hideOnMobile" id="About"><a href="./about.html">About and Games</a></li>
+          <li class="hideOnMobile" id="Home"><a href="./capital.html">Capitals</a></li>
+          <li class="hideOnMobile" id="About"><a href="./partsofspeech.html">Parts Of Speech</a></li>
+          <li class="hideOnMobile" id="Home"><a href="./punctuation.html">Punctuation</a></li>
+          <li class="hideOnMobile" id="About"><a href="./paragraphessaysentence copy.html">Sentence Paragragh Essay</a>
+          </li>
+          <li class="hideOnMobile" id="Home"><a href="./languagetranslator.html">Language Translator</a></li>
+
+          <li class="menu-button" onclick=showSidebar()><a href="#"><img
+                src="Images/menu_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""></a></li>
+        </ul>
+      </nav>
+      <!--  Nav Bar Options End-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <div class="container">
+        <header>
+          <h1>Learn Parts of Speech</h1>
+          <p>Click on a part of speech to learn more!</p>
+        </header>
+
+
+        <div class="part-of-speech-container">
+          <div class="part-of-speech-box" onclick="showPartOfSpeechInfo('Noun')">
+            <div class="part-of-speech" style="background-color: #333366;">Noun</div>
+          </div>
+          <div class="part-of-speech-box" onclick="showPartOfSpeechInfo('Verb')">
+            <div class="part-of-speech" style="background-color: #51519c;">Verb</div>
+          </div>
+          <div class="part-of-speech-box" onclick="showPartOfSpeechInfo('Adjective')">
+            <div class="part-of-speech" style="background-color: #90C2E7;">Adjective</div>
+          </div>
+          <div class="part-of-speech-box" onclick="showPartOfSpeechInfo('Adverb')">
+            <div class="part-of-speech" style="background-color: #4E8098;">Adverb</div>
+          </div>
+        </div>
+
+
+        
+        <div class="part-of-speech-box" onclick="showPartOfSpeechInfo('Preposition')">
+            <div class="part-of-speech" style="background-color: #723844;
+  margin-left: 150%;
+  margin-bottom: 39px;
+">Preposition</div>
+          </div>
+
+                    <div class="part-of-speech-box" onclick="showPartOfSpeechInfo('Metaphor')">
+            <div class="part-of-speech" style="background-color: #56a5a9;
+           margin-left: 460%; 
+           margin-bottom: 240px;
+
+            ">Metaphor</div>
+          </div>
+
+                    <div class="part-of-speech-box" onclick="showPartOfSpeechInfo('Conjunction')">
+            <div class="part-of-speech" style="background-color: #000000;
+           margin-left: 770%; 
+           margin-bottom: 440px;
+            ">Conjunction</div>
+          </div>
+
+                    <div class="part-of-speech-box" onclick="showPartOfSpeechInfo('Personification')">
+            <div class="part-of-speech" style="background-color: #48488d;
+                       margin-left: 460%; 
+           margin-bottom: 470px;
+            ">Personification</div>
+          </div>
+
+        <div class="info-box">
+          <h2 id="part-title">Click a part of speech</h2>
+          <p id="part-description">Click any part of speech above to see more details about it.</p>
+        </div>
+
+        <footer>
+          <p>Created to help you learn parts of speech!</p>
+        </footer>
+      </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <!--capitals quiz-->
+      <h2 id="quiz-instructions"> Quiz Time</h2>
+      <div id="quiz">
+        <div class="quiz-container">
+          <div class="timer">Time Left: <span id="time">30</span>s</div>
+          <div class="question">Question will appear here</div>
+          <div class="options"></div>
+          <div class="result">Your score: <span id="score">0</span></div>
+          <button class="restart-btn">Restart Quiz</button>
+        </div>
+      </div>
+      <br>
+      <!--capitals quiz end-->
+
+
+      <!--capital quiz end statement-->
+      <div id="capital-quiz-end-statement-div">
+        <h2 id="capital-quiz-end-statement">
+          If you didn't get 6 or more, Retake the Quiz
+        </h2>
+      </div>
+
+      <!---->
+
+
+
+
+      <script>
+        function showPartOfSpeechInfo(part) {
+          const partTitle = document.getElementById("part-title");
+          const partDescription = document.getElementById("part-description");
+
+          switch (part) {
+
+            case 'Noun':
+              partTitle.textContent = "Noun";
+              partDescription.textContent = "A noun is a word that names a person, place, thing, or idea. Examples: 'dog', 'city', 'happiness'.";
+              break;
+
+
+            case 'Verb':
+              partTitle.textContent = "Verb";
+              partDescription.textContent = "A verb is a word that expresses an action or state of being. Examples: 'run', 'speak', 'is'.";
+              break;
+
+
+            case 'Adjective':
+              partTitle.textContent = "Adjective";
+              partDescription.textContent = "An adjective is a word that describes or modifies a noun. Examples: 'happy', 'blue', 'big'.";
+              break;
+
+
+            case 'Adverb':
+              partTitle.textContent = "Adverb";
+              partDescription.textContent = "An adverb is a word that modifies a verb, adjective, or another adverb. Examples: 'quickly', 'very', 'well'.";
+              break;
+
+
+                          case 'Metaphor':
+              partTitle.textContent = "Metaphor";
+              partDescription.textContent = "A figure of speech in which a word or phrase is applied to an object or action to which it is not literally applicable.";
+              break;
+
+
+                         case 'Personification':
+              partTitle.textContent = "Personification";
+              partDescription.textContent = "Personifications are a literary device that gives human qualities, characteristics, or actions to inanimate objects, animals, or abstract ideas.";
+              break;
+
+
+                          case 'Preposition':
+              partTitle.textContent = "Preposition";
+              partDescription.textContent = "A preposition is a word that shows the relationship between a noun or pronoun and other words in a sentence, often by indicating location, time, or direction. Common examples include in, on, at, to, and under, and they are typically followed by a noun or pronoun, forming a prepositional phrase.";
+              break;
+
+
+                          case 'Conjunction':
+              partTitle.textContent = "Conjunction";
+              partDescription.textContent = "A conjunction is a word that connects words, phrases, or clauses, acting as a linking word to create more complex and flowing sentences. Examples include and, but, and or.";
+              break;
+
+
+                          case 'Click a part of speech':
+              partTitle.textContent = "Click a part of speech";
+              partDescription.textContent = "Click any part of speech above to see more details about it.";
+
+
+          }
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        // QUIZ CODE 
+        const quizData = [
+          {
+            question: "A:In the sentence, The excited dog ran quickly to greet me what part of speech is excited?",
+            options: ["Adjective", "Noun", "Verb", "None Of The Above  "],
+            answer: "Adjective"
+          },
+          {
+            question: "B: In the sentence, The cat stood by the window side, what is the verb?",
+            options: ["Mouse", "Adverb", "Stood", "Chased"],
+            answer: "Stood",
+          },
+          {
+            question: "C: In the sentence, She is running to the park, what is the verb?",
+            options: ["Park", "Noun", "She", "Running"],
+            answer: "Running"
+          },
+          {
+            question: "D: In the sentence, She quickly finished her homework, what is the adverb?",
+            options: ["Quickly", "Homework", "Quickly", "Finished"],
+            answer: "Quickly"
+          },
+          {
+            question: "E: A _______  is a word that names a person, place, thing, or idea. Examples: 'dog', 'city', 'happiness'. .",
+            options: ["Adverb", "Verb", "Noun ", "Adjective"],
+            answer: "Noun"
+          },
+          {
+            question: "In the sentence, My brother angrily slammed the front door, what part of speech is slammed?",
+            options: ["Noun", "Personification", "Verb", "4", "None"],
+            answer: "Verb"
+          },
+          {
+            question: "G:Is this a metaphor? The cat's fur was a blanket of warmth, (comparing the fur to a blanket)",
+            options: ["It's a Noun", "Yes", "No", "It's an Adverb", "None Of The Above"],
+            answer: "Yes"
+          },
+          {
+            question: "H: Is this a Personification,The wind whispered secrets through the trees,",
+            options: ["Its not a Personification", "Verb", "Yes", "No", "None OF The Above"],
+            answer: "Yes"
+          },
+          {
+            question: "I:The cat sat _______ the warm windowsill.",
+            options: ["On", "Gold", "Noun", "Right", "None of The Above"],
+            answer: "On"
+          },
+          {
+            question: "J:  I will go to the store, ______ I'm out of milk.",
+            options: ["With", "Doesn't Make Sense", "Outside", "because", "None Of The Above"],
+            answer: "And"
+          }
+        ];
+
+        let currentQuestion = 0;
+        let score = 0;
+        let timeLeft = 25;
+        let timerInterval;
+        const timerEl = document.getElementById('time');
+        const questionEl = document.querySelector('.question');
+        const optionsEl = document.querySelector('.options');
+        const resultEl = document.querySelector('.result');
+        const scoreEl = document.getElementById('score');
+        const restartBtn = document.querySelector('.restart-btn');
+
+        // Function to load the question
+        function loadQuestion() {
+          if (currentQuestion >= quizData.length) {
+            endQuiz();
+            return;
+          }
+          clearInterval(timerInterval);
+          timeLeft = 25;
+          timerEl.textContent = timeLeft;
+          startTimer();
+          const currentQuiz = quizData[currentQuestion];
+          questionEl.textContent = currentQuiz.question;
+          optionsEl.innerHTML = ''; // Clear previous options
+          currentQuiz.options.forEach(option => {
+            const button = document.createElement('button');
+            button.classList.add('option');
+            button.textContent = option;
+            button.onclick = () => checkAnswer(option);
+            optionsEl.appendChild(button);
+          });
+        }
+
+        // Check the answer
+        function checkAnswer(selectedOption) {
+          if (selectedOption === quizData[currentQuestion].answer) {
+            score++;
+          }
+          currentQuestion++;
+          loadQuestion();
+        }
+
+        // Start the timer
+        function startTimer() {
+          timerInterval = setInterval(() => {
+            timeLeft--;
+            timerEl.textContent = timeLeft;
+            if (timeLeft <= 0) {
+              clearInterval(timerInterval);
+              endQuiz();
+            }
+          }, 1000);
+        }
+
+        // End the quiz and show the results
+        function endQuiz() {
+          clearInterval(timerInterval);
+          questionEl.style.display = 'none';
+          optionsEl.style.display = 'none';
+          resultEl.style.display = 'block';
+          scoreEl.textContent = score;
+          restartBtn.style.display = 'block';
+        }
+
+        // Restart the quiz
+        restartBtn.addEventListener('click', () => {
+          // Reset variables
+          currentQuestion = 0;
+          score = 0;
+          timeLeft = 25;
+          timerEl.textContent = timeLeft;
+
+          // Reset the display
+          questionEl.style.display = 'block';
+          optionsEl.style.display = 'flex'; // Ensure options are displayed correctly
+          resultEl.style.display = 'none';
+          restartBtn.style.display = 'none';
+
+          // Load the first question
+          loadQuestion();
+        });
+
+        // Initialize the quiz with the first question
+        loadQuestion();
+      </script>
+
+
+    </div>
+  </div>
+
+
+
+  </div>
+
+  </div>
+
+
+
+</body>
+
+</html>

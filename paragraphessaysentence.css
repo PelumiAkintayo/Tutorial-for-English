@@ -1,0 +1,144 @@
+*{
+    margin: 0%;
+}
+
+#logo{
+    width: 10%;
+    height: auto;
+    position: absolute; 
+}
+
+#navbar{
+     position: sticky;
+  top: 0;
+    height: 120px;
+background-color: #51519c;
+}
+
+#homepage a{
+     text-decoration: none;
+    color: #283360;
+    cursor: pointer;
+    font-size: xx-large;
+    margin-left: 680px;
+    width: fit-content;
+    border: #90C2E7;
+    border-radius: 4px;
+    background-color: #90C2E7;
+    padding-left: 10px;
+    padding-right: 10px;  
+}
+
+
+
+/* Nav Bar Styling and Logo */
+
+
+
+#logo{
+    width: 10%;
+    height: auto;
+    position: absolute;
+}
+
+#navbar{
+    height: 120px;
+background-color: #51519c;
+}
+
+nav {
+    background-color: #51519c;
+    display: flex;
+    padding-top: 2%;
+}
+
+nav ul {
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+nav li {
+    height: 50px;
+}
+
+nav a {
+    height: 100%;
+    padding: 0 30px;
+    font-weight: 500;
+    font-size: 1.01rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: #FCF7F8;
+    font-family: "Raleway", sans-serif;
+}
+
+nav a:hover {
+    background-color:#333366;
+    border-radius: 5px;
+    margin-right: 5px;
+    zoom:normal
+}
+
+nav li:first-child {
+    margin-right: auto;
+}
+.sidebar {
+    padding-right: 10%;
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 225px;
+ background-color: #51519c;
+    backdrop-filter: blur(12px);
+    list-style: none;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.sidebar li {
+    width: 100%;
+}
+
+.sidebar a {
+    width: 100%;
+}
+
+.menu-button {
+    display: none;
+}
+
+@media(max-width: 800px) {
+    .hideOnMobile {
+        display: none;
+    }
+
+    .menu-button {
+        display: block;
+    }
+}
+
+@media(max-width: 400px) {
+    .sidebar {
+        width: 100%;
+    }
+}
+
+.heading h1 {
+    font-family: "Oswald", sans-serif;
+    color: var(--base-clr);
+    font-weight: 700;
+}
+@media(min-width:900px) {
+    .heading {
+        font-size: 1.8rem;
+        font-weight: bold;
+    }
+    
+}

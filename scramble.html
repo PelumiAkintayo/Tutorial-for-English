@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Word Scramble Game</title>
+  <link rel="stylesheet" href="scramble.css">
+</head>
+<body>
+
+
+
+    <div id="navbar">
+
+        <div id="navlogo">
+
+            <img src="images/pfa-tutorials-high-resolution-logo-removebg-preview.png" id="logo" alt="">
+
+
+            <!--  Nav Bar Options-->
+            <nav>
+    <ul class="sidebar">
+      <li onclick=hideSidebar()><a href="#"><img src="Images/close_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""> </a></li>
+      <li>  <a href="./index.html" id="Home">Home</a>    </li>
+      <li>  <a href="./about.html" id="About">About and Games</a>    </li>
+      <li>  <a href="./capital.html" id="capitals">Capitals</a>  </li>      
+      <li>  <a href="./partsofspeech.html" id="Login">Parts Of Speech</a>    </li>
+      <li>  <a href="./punctuation.html" id="Login">Punctuation</a>    </li>
+      <li>  <a href="./paragraphessaysentence copy.html" id="Login">Sentence Paragraph Essay</a></li>
+                  <li>  <a href="./idk" id="Login">Langauge Translator</a>    </li>
+
+    </ul>
+    <ul>    
+      <li><a href="#"></a></li>
+      <li class="hideOnMobile" id="Home"><a href="./index.html">Home</a></li>
+      <li class="hideOnMobile" id="About"><a href="./about.html">About and Games</a></li>
+      <li class="hideOnMobile" id="Home"><a href="./capital.html">Capitals</a></li>
+      <li class="hideOnMobile" id="About"><a href="./partsofspeech.html">Parts Of Speech</a></li>
+      <li class="hideOnMobile" id="Home"><a href="./punctuation.html">Punctuation</a></li>
+      <li class="hideOnMobile" id="About"><a href="./paragraphessaysentence copy.html">Sentence Paragragh Essay</a></li>
+                  <li class="hideOnMobile" id="Home"><a href="./languagetranslator.html">Language Translator</a></li>
+
+
+      <li class="menu-button" onclick=showSidebar()><a href="#"><img src="Images/menu_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""></a></li>
+    </ul>
+  </nav>
+ <!--  Nav Bar Options End-->
+
+
+
+
+
+  <div class="game-container">
+    <h1>Word Scramble Game</h1>
+    <p>Unscramble the word:</p>
+    <p id="scrambled-word"></p>
+    <input type="text" id="user-input">
+    <button onclick="checkAnswer()">Submit</button>
+    <p id="message"></p>
+  </div>
+
+
+
+  <script>
+const words = ["apple", "banana", "orange", "grape", "mango","canada","nigeria","umbrella","words","english","grammar","neptune","erase","ocean","ghost","modes","glown","plant","plead"];
+let chosenWord = words[Math.floor(Math.random() * words.length)];
+let scrambledWord = scrambleWord(chosenWord);
+
+document.getElementById("scrambled-word").textContent = scrambledWord;
+
+function scrambleWord(word) {
+  let scrambled = word.split("");
+  for (let i = scrambled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [scrambled[i], scrambled[j]] = [scrambled[j], scrambled[i]];
+  }
+  return scrambled.join("");
+}
+
+function checkAnswer() {
+  const userInput = document.getElementById("user-input").value.toLowerCase();
+  if (userInput === chosenWord) {
+    document.getElementById("message").textContent = "Correct! Well done!";
+  } else {
+    document.getElementById("message").textContent = "Oops! Try again!";
+  }
+  document.getElementById("user-input").value = "";
+}
+
+  </script>
+    <script src="script.js"></script>
+</body>
+</html>

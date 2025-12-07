@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PFA Capitals</title>
+  <link rel="stylesheet" href="capitals.css">
+</head>
+
+<body>
+
+
+
+  <div id="navbar">
+
+    <div id="navlogo">
+
+      <img src="images/pfa-tutorials-high-resolution-logo-removebg-preview.png" id="logo" alt="">
+
+
+      <!--  Nav Bar Options-->
+      <nav>
+        <ul class="sidebar">
+          <li onclick=hideSidebar()><a href="#"><img src="Images/close_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png"
+                alt=""> </a></li>
+          <li> <a href="./index.html" id="Home">Home</a> </li>
+          <li> <a href="./about.html" id="About">About and Games</a> </li>
+          <li> <a href="./capital.html" id="capitals">Capitals</a> </li>
+          <li> <a href="./partsofspeech.html" id="Login">Parts Of Speech</a> </li>
+          <li> <a href="./punctuation.html" id="Login">Punctuation</a> </li>
+          <li> <a href="./paragraphessaysentence copy.html" id="Login">Sentence Paragraph Essay</a></li>
+                      <li>  <a href="./idk" id="Login">Langauge Translator</a>    </li>
+
+        </ul>
+        <ul>
+          <li><a href="#"></a></li>
+          <li class="hideOnMobile" id="Home"><a href="./index.html">Home</a></li>
+          <li class="hideOnMobile" id="About"><a href="./about.html">About and Games</a></li>
+          <li class="hideOnMobile" id="Home"><a href="./capital.html">Capitals</a></li>
+          <li class="hideOnMobile" id="About"><a href="./partsofspeech.html">Parts Of Speech</a></li>
+          <li class="hideOnMobile" id="Home"><a href="./punctuation.html">Punctuation</a></li>
+          <li class="hideOnMobile" id="About"><a href="./paragraphessaysentence copy.html">Sentence Paragragh Essay</a>
+          </li>
+                      <li class="hideOnMobile" id="Home"><a href="./languagetranslator.html">Language Translator</a></li>
+
+
+          <li class="menu-button" onclick=showSidebar()><a href="#"><img
+                src="Images/menu_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""></a></li>
+        </ul>
+      </nav>
+      <!--  Nav Bar Options End-->
+    </div>
+  </div>
+
+
+  <div id="homepage">
+    <div homepg>
+      <a href="./index.html">Home Page</a>
+    </div>
+  </div>
+
+
+
+  <div id="learncapitalsvideo">
+    <p>Firstly Watch This Video To Begin With The Tutorial</p>
+    <a href="https://www.youtube.com/watch?v=ZvKcw3uRU5w&t=2s"><img src="images/Capital Letters.png" alt=""></a>
+  </div>
+
+
+  <div id="learncapitals">
+    <p>Now that you have watched the video, Read The Page and Follow The Instructions.</p>
+    <p id="instructions">Practice What Was Written In The Video And Make Some Simple Senctences Of Your Own Using The 8 Ways,
+      And Make Sure To Use Capital Letters.<br>Click The Link/Image Below To Go To The Site You'll Be Typing On. GooGle
+      Docs</p>
+  </div>
+
+
+
+  <!--google docs img-->
+  <div id="ggldocs"> <a href="https://docs.google.com/document/u/0/" id="docimg">
+      <img src="images/Img_for_docs-removebg-preview.png" id="docimg"></a> </div>
+  <!--google docs img end-->
+
+
+
+  <!--capitals quiz-->
+  <h2 id="quiz-instructions"> Quiz Time</h2>
+  <div id="quiz">
+    <div class="quiz-container">
+      <div class="timer">Time Left: <span id="time">30</span>s</div>
+      <div class="question">Question will appear here</div>
+      <div class="options"></div>
+      <div class="result">Your score: <span id="score">0</span></div>
+      <button class="restart-btn">Restart Quiz</button>
+    </div>
+    </div>
+    <br>
+    <!--capitals quiz end-->
+
+
+    <!--capital quiz end statement-->
+    <div id="capital-quiz-end-statement-div">
+    <h2 id="capital-quiz-end-statement">
+      If you didn't get 6 or more, Retake the Quiz
+    </h2>
+</div>
+
+    <!---->
+
+
+
+    <script>
+      const quizData = [
+        {
+          question: "A: Should you Use Capital Letter At The Beggining Of a Sentence",
+          options: ["Yes", "No", "Sometimes", "Only if It starts with L or D"],
+          answer: "Yes"
+        },
+        {
+          question: "B: Should you Use Capital Letters If You're Writing Religion Names",
+          options: ["Only if it is Christianity", "Yes", "No", "Sometimes"],
+          answer: "Yes"
+        },
+        {
+          question: "C: Which is all in capital letters or all caps?",
+          options: ["ENGLish", "GRAMMAR", "english", "CaPITALs"],
+          answer: "GRAMMAR"
+        },
+        {
+          question: "D: Which One Is Spelt Correctly",
+          options: ["Gramar", "Grmmar", "Grammar", "gramma"],
+          answer: "Grammar"
+        },
+        {
+          question: "E: The _______ word in an English sentence begins with a capital letter.",
+          options: ["Longest", "Last", "Most Important", "First"],
+          answer: "First"
+        },
+        {
+          question: "F: How many capital letters can you find?: My address is 17 Brown St., Cambridge, CB2 1LA, U.K.",
+          options: ["9", "10", "5", "4", "None"],
+          answer: "10"
+        },
+        {
+          question: "G: Which is always capitalized?",
+          options: ["The Word I", "The Word Earth", "The Word President", "None Of The Above", "The Word Please"],
+          answer: "The Word I"
+        },
+        {
+          question: "H: Which are NOT normally capitalized?",
+          options: ["The letter I", "Months of the year", " Days of the week", "None Of The Above", "Names of the seasons"],
+          answer: "Names of the seasons"
+        },
+        {
+          question: "I:  What do we call words that are only capitalized when used before a name, such as `Professor Chomsky` and Queen Victoria?",
+          options: ["Honors", "First Name", "Last Names", "titles", "None of The Above"],
+          answer: "titles"
+        },
+        {
+          question: "J: Which word is wrongly capitalized?: The Police searched a blue Honda near St Paul's Cathedral.",
+          options: ["Police", "Honda", "St Paul's Cathedral", "None Of The Above", "The"],
+          answer: "Honda"
+        }
+      ];
+
+      let currentQuestion = 0;
+      let score = 0;
+      let timeLeft = 25;
+      let timerInterval;
+      const timerEl = document.getElementById('time');
+      const questionEl = document.querySelector('.question');
+      const optionsEl = document.querySelector('.options');
+      const resultEl = document.querySelector('.result');
+      const scoreEl = document.getElementById('score');
+      const restartBtn = document.querySelector('.restart-btn');
+
+      // Function to load the question
+      function loadQuestion() {
+        if (currentQuestion >= quizData.length) {
+          endQuiz();
+          return;
+        }
+        clearInterval(timerInterval);
+        timeLeft = 25;
+        timerEl.textContent = timeLeft;
+        startTimer();
+        const currentQuiz = quizData[currentQuestion];
+        questionEl.textContent = currentQuiz.question;
+        optionsEl.innerHTML = ''; // Clear previous options
+        currentQuiz.options.forEach(option => {
+          const button = document.createElement('button');
+          button.classList.add('option');
+          button.textContent = option;
+          button.onclick = () => checkAnswer(option);
+          optionsEl.appendChild(button);
+        });
+      }
+
+      // Check the answer
+      function checkAnswer(selectedOption) {
+        if (selectedOption === quizData[currentQuestion].answer) {
+          score++;
+        }
+        currentQuestion++;
+        loadQuestion();
+      }
+
+      // Start the timer
+      function startTimer() {
+        timerInterval = setInterval(() => {
+          timeLeft--;
+          timerEl.textContent = timeLeft;
+          if (timeLeft <= 0) {
+            clearInterval(timerInterval);
+            endQuiz();
+          }
+        }, 1000);
+      }
+
+      // End the quiz and show the results
+      function endQuiz() {
+        clearInterval(timerInterval);
+        questionEl.style.display = 'none';
+        optionsEl.style.display = 'none';
+        resultEl.style.display = 'block';
+        scoreEl.textContent = score;
+        restartBtn.style.display = 'block';
+      }
+
+      // Restart the quiz
+      restartBtn.addEventListener('click', () => {
+        // Reset variables
+        currentQuestion = 0;
+        score = 0;
+        timeLeft = 25;
+        timerEl.textContent = timeLeft;
+
+        // Reset the display
+        questionEl.style.display = 'block';
+        optionsEl.style.display = 'flex'; // Ensure options are displayed correctly
+        resultEl.style.display = 'none';
+        restartBtn.style.display = 'none';
+
+        // Load the first question
+        loadQuestion();
+      });
+
+      // Initialize the quiz with the first question
+      loadQuestion();
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,285 @@
+:root {
+    --base-clr: #1f2022;
+    --line-clr: #42434a;
+    --hover-clr: #222533;
+    --header-text-clr: #F5F5F5;
+    --text-clr: black;
+    --accent-clr: #252530;
+    --secondary-text-clr: #b0b3c1;
+}
+*{
+    margin: 0%;
+}
+
+
+
+#main a:hover{
+    cursor: pointer;
+}
+
+#main{
+    display: grid;
+    grid-template-columns: 15% 15% 15% 15%;
+    gap: 5%;
+    padding-left: 20%;
+    padding-right: 2%;
+    padding-top: 5%;
+}
+/* Media Query For The Main Site 
+
+@media (max-width:1050px) {
+#partsofspeech,
+#capitals,
+#punctuation,
+#sentenceparagraphessay{ 
+ display: flex;
+ flex-direction: column;
+  gap: 50px;
+ width: 450px;
+height: 100px;
+text-align: center;
+align-items: center;
+margin: 0%;
+padding: 0%;
+margin-top: 50px;
+}
+
+@media (max-width:1050px) {
+#main{ 
+ display: flex;
+ flex-direction: column;
+  gap: 50px;
+ width: 450px;
+height: 100px;
+text-align: center;
+align-items: center;
+margin: 0%;
+padding: 0%;
+margin-top: 50px;
+}
+}
+ Main Button Media Query End*/  
+
+
+
+#main #advicestart{
+border: #222533;
+border-radius: 4px;
+text-align: center;
+text-decoration:none ;
+color: white;
+/* Isn't working*/    
+}
+
+
+
+
+button{
+    width: 10%;
+    height: 70px ;
+    margin: 10px;
+    padding-left: 31%;
+    border-radius: 5px;
+}
+#main button:hover{cursor: pointer;}
+
+#main a{
+    text-decoration: none;
+    color: #283360;
+}
+
+/* buttons*/
+
+#punctuation{
+    background-color: #A31621;
+    padding: 10%;
+    width: 150px;
+    text-align: center;
+    border-radius: 10px;
+    font-size: x-large;
+    height: 100px;
+}
+
+
+#sentenceparagraphessay{
+       background-color: #CED3DC;
+    padding: 7%;
+      width: 150px;
+    text-align: center;
+    border-radius: 10px;
+    font-size: x-large;
+}
+
+#capitals{
+       background-color: #c6dbff;
+    padding: 10%;
+      width: 150px;
+    text-align: center;
+    border-radius: 10px;
+    font-size: x-large;
+}
+
+#capital{
+       background-color: #51519c;
+    text-align: center;
+    border-radius: 10px;
+    font-size: x-large;
+}
+
+#partsofspeech{
+    background-color: #4E8098;
+        padding: 7%;
+          width: 150px;
+    text-align: center; 
+    border-radius: 10px;
+    font-size: x-large;
+}
+    
+
+
+/* explanation/introduction*/
+
+.explain b {
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    text-align: center;
+    padding-left: 15px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#explain-text b{
+    font-family: cursive;
+    background-image: linear-gradient(to left, #283360 , #c6dbff , #333366, #405ee6);
+    -webkit-background-clip: text;
+    background-clip: text;
+     -webkit-text-fill-color: transparent;
+        color: transparent;
+}
+
+.explain{
+    font-size: 20px;
+    padding-left: 55px;
+        padding-top: 5%;
+}
+
+
+
+
+/* Nav Bar Styling and Logo */
+
+
+
+#logo{
+    margin-bottom: 100px;
+    width: 10%;
+    height: auto;
+    position: absolute;
+}
+
+
+
+#navbar{
+     position: sticky;
+  top: 0;
+    height: 120px;
+background-color: #51519c;
+}
+
+nav {
+    background-color: #51519c;
+    display: flex;
+    padding-top: 2%;
+}
+
+nav ul {
+    width: 100%;
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+nav li {
+    height: 50px;
+}
+
+nav a {
+    height: 100%;
+    padding: 0 30px;
+    font-weight: 500;
+    font-size: 1.01rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: #FCF7F8;
+    font-family: "Raleway", sans-serif;
+}
+
+nav a:hover {
+    background-color:#333366;
+    border-radius: 5px;
+    margin-right: 5px;
+    zoom:normal
+}
+
+nav li:first-child {
+    margin-right: auto;
+}
+
+.sidebar {
+    padding-right: 10%;
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 225px;
+ background-color: #51519c;
+    backdrop-filter: blur(12px);
+    list-style: none;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.sidebar li {
+    width: 100%;
+}
+
+.sidebar a {
+    width: 100%;
+}
+
+.menu-button {
+    display: none;
+}
+
+@media(max-width: 800px) {
+    .hideOnMobile {
+        display: none;
+    }
+
+    .menu-button {
+        display: block;
+    }
+}
+
+@media(max-width: 400px) {
+    .sidebar {
+        width: 100%;
+    }
+}
+
+.heading h1 {
+    font-family: "Oswald", sans-serif;
+    color: var(--base-clr);
+    font-weight: 700;
+}
+@media(min-width:900px) {
+    .heading {
+        font-size: 1.8rem;
+        font-weight: bold;
+    }
+    
+}
