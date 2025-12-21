@@ -62,6 +62,7 @@
     <h1>Word Guessing Game</h1>
     <p>Guess the word:</p>
     <div id="word"></div>
+    <p id="hint"></p>
     <input type="text" id="letter" maxlength="1">
     <button onclick="guessLetter()">Guess</button>
     <p id="message"></p>
@@ -77,15 +78,47 @@
 
 
 
-  <script>
-const words = ["apple", "banana", "orange", "grape", "mango","canada","nigeria","umbrella","words","english","grammar","neptune","erase","ocean","ghost","modes","glown","plant","plead"];
-let chosenWord = words[Math.floor(Math.random() * words.length)];
-let displayWord = Array(chosenWord.length).fill("_");
-let guessedLetters = [];
-let attempts = 0;
+<script>
+const wordsWithHints = {
+  "apple": "A common red or green fruit",
+  "banana": "A long yellow fruit",
+  "orange": "A citrus fruit",
+  "grape": "Small round fruit often in bunches",
+  "mango": "A tropical sweet fruit",
+  "canada": "A country in North America",
+  "nigeria": "A country in Africa",
+  "umbrella": "Used to stay dry in the rain",
+  "words": "Units of language",
+  "english": "A widely spoken language",
+  "grammar": "Rules of language structure",
+  "neptune": "A planet in the solar system",
+  "erase": "To remove something written",
+  "ocean": "Large body of salt water",
+  "ghost": "A spirit or apparition",
+  "modes": "Different ways of operation",
+  "glown": "Past tense of shine or illuminate",
+  "plant": "A living organism that grows in soil",
+  "plead": "To beg or appeal"
+};
 
-document.getElementById("word").textContent = displayWord.join(" ");
-document.getElementById("guessed").textContent = guessedLetters.join(", ");
+const words = Object.keys(wordsWithHints);
+let chosenWord, displayWord, guessedLetters, attempts;
+
+function startGame() {
+  chosenWord = words[Math.floor(Math.random() * words.length)];
+  displayWord = Array(chosenWord.length).fill("_");
+  guessedLetters = [];
+  attempts = 0;
+
+  document.getElementById("word").textContent = displayWord.join(" ");
+  document.getElementById("guessed").textContent = guessedLetters.join(", ");
+  document.getElementById("attempts").textContent = attempts;
+  document.getElementById("message").textContent = "";
+  document.getElementById("hint").textContent = "Hint: " + wordsWithHints[chosenWord];
+}
+
+// Call startGame initially
+startGame();
 
 function guessLetter() {
   const letter = document.getElementById("letter").value.toLowerCase();
@@ -116,12 +149,19 @@ function guessLetter() {
 
   if (displayWord.join("") === chosenWord) {
     document.getElementById("message").textContent = "You guessed the word!";
+    
+    // Reset the game after 2.5 seconds
+    setTimeout(() => {
+      startGame();
+    }, 2500);
   }
 
   document.getElementById("letter").value = "";
 }
+</script>
 
-  </script>
+
+
 
   <script src="script.js"></script>
 </body>

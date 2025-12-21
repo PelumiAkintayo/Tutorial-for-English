@@ -52,22 +52,53 @@
 
   <div class="game-container">
     <h1>Word Scramble Game</h1>
-    <p>Unscramble the word:</p>
-    <p id="scrambled-word"></p>
-    <input type="text" id="user-input">
-    <button onclick="checkAnswer()">Submit</button>
-    <p id="message"></p>
+<p id="scrambled-word"></p>
+<p id="hint"></p>
+<input type="text" id="user-input">
+<button onclick="checkAnswer()">Check</button>
+<p id="message"></p>
   </div>
 
+<script>
+// Example dictionary of words with hints
+const dictionary = {
+  "apple": "A common red or green fruit",
+  "banana": "A long yellow fruit",
+  "orange": "A citrus fruit",
+  "grape": "Small round fruit often in bunches",
+  "mango": "A tropical sweet fruit",
+  "canada": "A country in North America",
+  "nigeria": "A country in Africa",
+  "umbrella": "Used to stay dry in the rain",
+  "words": "Units of language",
+  "english": "A widely spoken language",
+  "grammar": "Rules of language structure",
+  "neptune": "A planet in the solar system",
+  "erase": "To remove something written",
+  "ocean": "Large body of salt water",
+  "ghost": "A spirit or apparition",
+  "modes": "Different ways of operation",
+  "glown": "Past tense of shine or illuminate",
+  "plant": "A living organism that grows in soil",
+  "plead": "To beg or appeal"
+};
 
+const words = Object.keys(dictionary);
+let chosenWord, scrambledWord;
 
-  <script>
-const words = ["apple", "banana", "orange", "grape", "mango","canada","nigeria","umbrella","words","english","grammar","neptune","erase","ocean","ghost","modes","glown","plant","plead"];
-let chosenWord = words[Math.floor(Math.random() * words.length)];
-let scrambledWord = scrambleWord(chosenWord);
+// Function to start or reset the game
+function startGame() {
+  // Pick a random word from the dictionary
+  chosenWord = words[Math.floor(Math.random() * words.length)];
+  scrambledWord = scrambleWord(chosenWord);
 
-document.getElementById("scrambled-word").textContent = scrambledWord;
+  document.getElementById("scrambled-word").textContent = scrambledWord;
+  document.getElementById("hint").textContent = "Hint: " + dictionary[chosenWord];
+  document.getElementById("message").textContent = "";
+  document.getElementById("user-input").value = "";
+}
 
+// Scramble a word
 function scrambleWord(word) {
   let scrambled = word.split("");
   for (let i = scrambled.length - 1; i > 0; i--) {
@@ -77,17 +108,28 @@ function scrambleWord(word) {
   return scrambled.join("");
 }
 
+// Check user's guess
 function checkAnswer() {
   const userInput = document.getElementById("user-input").value.toLowerCase();
   if (userInput === chosenWord) {
     document.getElementById("message").textContent = "Correct! Well done!";
+    
+    // Pick a new word after 2.5 seconds
+    setTimeout(() => {
+      startGame();
+    }, 2500);
+
   } else {
     document.getElementById("message").textContent = "Oops! Try again!";
   }
   document.getElementById("user-input").value = "";
 }
 
-  </script>
+// Start the first game
+startGame();
+</script>
+
+
     <script src="script.js"></script>
 </body>
 </html>

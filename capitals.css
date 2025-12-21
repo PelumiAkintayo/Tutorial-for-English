@@ -2,6 +2,11 @@
     margin: 0%;
 }
 
+body {
+    background-image: url(images/blue-background-banner-perfect-canva.jpg);
+}
+
+
 #logo {
     width: 10%;
     height: auto;
@@ -101,7 +106,6 @@ nav li:first-child {
 }
 
 .sidebar {
-    padding-right: 10%;
     position: fixed;
     top: 0;
     right: 0;
@@ -245,14 +249,15 @@ nav li:first-child {
 
 /*Quiz*/
 #quiz-instructions {
+    margin-top: 100px;
     text-align: center;
     font-size: xx-large;
 }
 
 
 #quiz {
+        background-image: url(images/blue-background-banner-perfect-canva.jpg);
     font-family: Arial, sans-serif;
-    background-color: white;
     color: #333;
     padding: 0;
     display: flex;

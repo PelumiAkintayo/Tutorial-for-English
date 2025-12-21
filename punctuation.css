@@ -87,9 +87,7 @@ nav a:hover {
 nav li:first-child {
     margin-right: auto;
 }
-
 .sidebar {
-    padding-right: 10%;
     position: fixed;
     top: 0;
     right: 0;

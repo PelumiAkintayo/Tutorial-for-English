@@ -113,52 +113,52 @@
     <script>
       const quizData = [
         {
-          question: "A: Should you Use Capital Letter At The Beggining Of a Sentence",
+          question: "1: Should you Use Capital Letter At The Beggining Of a Sentence",
           options: ["Yes", "No", "Sometimes", "Only if It starts with L or D"],
           answer: "Yes"
         },
         {
-          question: "B: Should you Use Capital Letters If You're Writing Religion Names",
+          question: "2: Should you Use Capital Letters If You're Writing Religion Names",
           options: ["Only if it is Christianity", "Yes", "No", "Sometimes"],
           answer: "Yes"
         },
         {
-          question: "C: Which is all in capital letters or all caps?",
+          question: "3: Which is all in capital letters or all caps?",
           options: ["ENGLish", "GRAMMAR", "english", "CaPITALs"],
           answer: "GRAMMAR"
         },
         {
-          question: "D: Which One Is Spelt Correctly",
+          question: "4: Which One Is Spelt Correctly",
           options: ["Gramar", "Grmmar", "Grammar", "gramma"],
           answer: "Grammar"
         },
         {
-          question: "E: The _______ word in an English sentence begins with a capital letter.",
+          question: "5: The _______ word in an English sentence begins with a capital letter.",
           options: ["Longest", "Last", "Most Important", "First"],
           answer: "First"
         },
         {
-          question: "F: How many capital letters can you find?: My address is 17 Brown St., Cambridge, CB2 1LA, U.K.",
+          question: "6: How many capital letters can you find?: My address is 17 Brown St., Cambridge, CB2 1LA, U.K.",
           options: ["9", "10", "5", "4", "None"],
           answer: "10"
         },
         {
-          question: "G: Which is always capitalized?",
+          question: "7: Which is always capitalized?",
           options: ["The Word I", "The Word Earth", "The Word President", "None Of The Above", "The Word Please"],
           answer: "The Word I"
         },
         {
-          question: "H: Which are NOT normally capitalized?",
+          question: "8: Which are NOT normally capitalized?",
           options: ["The letter I", "Months of the year", " Days of the week", "None Of The Above", "Names of the seasons"],
           answer: "Names of the seasons"
         },
         {
-          question: "I:  What do we call words that are only capitalized when used before a name, such as `Professor Chomsky` and Queen Victoria?",
+          question: "9:  What do we call words that are only capitalized when used before a name, such as `Professor Chomsky` and Queen Victoria?",
           options: ["Honors", "First Name", "Last Names", "titles", "None of The Above"],
           answer: "titles"
         },
         {
-          question: "J: Which word is wrongly capitalized?: The Police searched a blue Honda near St Paul's Cathedral.",
+          question: "10: Which word is wrongly capitalized?: The Police searched a blue Honda near St Paul's Cathedral.",
           options: ["Police", "Honda", "St Paul's Cathedral", "None Of The Above", "The"],
           answer: "Honda"
         }
@@ -174,6 +174,7 @@
       const resultEl = document.querySelector('.result');
       const scoreEl = document.getElementById('score');
       const restartBtn = document.querySelector('.restart-btn');
+      const totalQuestions = 10; 
 
       // Function to load the question
       function loadQuestion() {
@@ -224,7 +225,7 @@
         questionEl.style.display = 'none';
         optionsEl.style.display = 'none';
         resultEl.style.display = 'block';
-        scoreEl.textContent = score;
+scoreEl.textContent = score + "/10";
         restartBtn.style.display = 'block';
       }
 

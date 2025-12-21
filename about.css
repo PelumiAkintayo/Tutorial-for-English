@@ -87,7 +87,6 @@ nav li:first-child {
 }
 
 .sidebar {
-    padding-right: 10%;
     position: fixed;
     top: 0;
     right: 0;

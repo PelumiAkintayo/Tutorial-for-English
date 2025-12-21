@@ -5,9 +5,15 @@
 
 }
 
+#entire{
+    background-image: url(images/Blue\ Watercolor\ Painting\ Phone\ Wallpaper.png);
+background-size: cover;
+}
+
 body {
   font-family: 'Arial', sans-serif;
-    background: #fff;
+background-image: url(images/Blue\ Watercolor\ Painting\ Phone\ Wallpaper.png);
+background-size: cover;
   color: #333;
   display: flex;
   justify-content: center;
@@ -241,7 +247,6 @@ nav li:first-child {
 
 #quiz {
     font-family: Arial, sans-serif;
-    background-color: white;
     color: #333;
     padding: 0;
     display: flex;
